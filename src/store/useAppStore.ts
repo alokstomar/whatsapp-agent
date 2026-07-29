@@ -141,7 +141,6 @@ export const useAppStore = create<AppStore>()(
         }));
       },
 
-      setConversations: (conversations) => set({ conversations }),
       setMessagesForConversation: (conversationId, newMsgs) =>
         set((s) => ({
           messages: {

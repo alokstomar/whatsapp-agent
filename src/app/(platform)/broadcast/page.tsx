@@ -1002,7 +1002,10 @@ function ManualBroadcast({ onSwitchToSchedule }: { onSwitchToSchedule?: (msg: st
 type ScheduleMode = 'INTERVAL' | 'MANUAL' | 'FOLLOW_UP';
 
 function ScheduledBroadcast({ initialMessage = '' }: { initialMessage?: string }) {
-  const employees = getAllEmployees();
+  const [employees, setEmployees] = useState<any[]>([]);
+  useEffect(() => {
+    getEmployeesApi().then((data) => setEmployees(data || [])).catch(() => {});
+  }, []);
   const { addToast } = useAppStore();
 
   const [mode, setMode] = useState<ScheduleMode>('INTERVAL');
