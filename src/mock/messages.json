@@ -1,0 +1,44 @@
+{
+  "conv_001": [
+    { "id": "msg_001_01", "conversationId": "conv_001", "from": "bot", "type": "template", "text": "Good morning Rahul! 🌅 Please mark your attendance for today. Reply PRESENT to confirm. Have a productive day!", "timestamp": "2026-07-28T03:30:00Z", "status": "read" },
+    { "id": "msg_001_02", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Good morning sir! 🙏", "timestamp": "2026-07-28T04:15:00Z", "status": "read" },
+    { "id": "msg_001_03", "conversationId": "conv_001", "from": "boss", "type": "text", "text": "Rahul, please make sure to submit attendance before 10 AM.", "timestamp": "2026-07-28T04:30:00Z", "status": "read" },
+    { "id": "msg_001_04", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Sure sir, will do it right away.", "timestamp": "2026-07-28T04:35:00Z", "status": "read" },
+    { "id": "msg_001_05", "conversationId": "conv_001", "from": "boss", "type": "text", "text": "Also, how is the Sharma Industries proposal coming along?", "timestamp": "2026-07-28T05:00:00Z", "status": "read" },
+    { "id": "msg_001_06", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Proposal is 80% done sir. Will share by noon today for your review.", "timestamp": "2026-07-28T05:10:00Z", "status": "read" },
+    { "id": "msg_001_07", "conversationId": "conv_001", "from": "employee", "type": "document", "text": "Sharma_Industries_Proposal_Draft.pdf", "mediaName": "Sharma_Industries_Proposal_Draft.pdf", "mediaSize": 2048000, "timestamp": "2026-07-28T05:45:00Z", "status": "read" },
+    { "id": "msg_001_08", "conversationId": "conv_001", "from": "boss", "type": "text", "text": "Good work. Reviewed it. Make changes on page 3 - pricing section. Increase by 10%.", "timestamp": "2026-07-28T06:30:00Z", "status": "read" },
+    { "id": "msg_001_09", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Understood sir. Will update and resend.", "timestamp": "2026-07-28T06:35:00Z", "status": "read" },
+    { "id": "msg_001_10", "conversationId": "conv_001", "from": "bot", "type": "text", "text": "⏰ Reminder: Please submit your afternoon task update by 3 PM today.", "timestamp": "2026-07-28T07:00:00Z", "status": "read" },
+    { "id": "msg_001_11", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Sir, I haven't submitted attendance yet, will do it in 10 minutes.", "timestamp": "2026-07-28T07:30:00Z", "status": "delivered" },
+    { "id": "msg_001_12", "conversationId": "conv_001", "from": "employee", "type": "text", "text": "Done! Attendance marked. Also updated the proposal.", "timestamp": "2026-07-28T07:45:00Z", "status": "delivered" }
+  ],
+  "conv_002": [
+    { "id": "msg_002_01", "conversationId": "conv_002", "from": "bot", "type": "text", "text": "Good morning Priya! 👋 Wishing you a great day. Please share today's HR update.", "timestamp": "2026-07-28T03:00:00Z", "status": "read" },
+    { "id": "msg_002_02", "conversationId": "conv_002", "from": "employee", "type": "text", "text": "Good morning! Today we have 3 new joinee onboardings at 10 AM.", "timestamp": "2026-07-28T04:00:00Z", "status": "read" },
+    { "id": "msg_002_03", "conversationId": "conv_002", "from": "boss", "type": "text", "text": "Great. Please ensure their system access is ready before they join.", "timestamp": "2026-07-28T04:15:00Z", "status": "read" },
+    { "id": "msg_002_04", "conversationId": "conv_002", "from": "employee", "type": "text", "text": "Already coordinated with IT. Everything is set up. ✅", "timestamp": "2026-07-28T04:20:00Z", "status": "read" },
+    { "id": "msg_002_05", "conversationId": "conv_002", "from": "boss", "type": "text", "text": "What about the new leave policy? Has it been shared?", "timestamp": "2026-07-28T06:30:00Z", "status": "read" },
+    { "id": "msg_002_06", "conversationId": "conv_002", "from": "employee", "type": "text", "text": "The new leave policy document has been circulated to all teams.", "timestamp": "2026-07-28T07:15:00Z", "status": "read" }
+  ],
+  "conv_005": [
+    { "id": "msg_005_01", "conversationId": "conv_005", "from": "bot", "type": "text", "text": "📋 Operations Morning Briefing: Today's priorities:\n1. Dispatch: 45 orders pending\n2. Inventory check at 2 PM\n3. Client visit at 4 PM\nStay sharp team! 💪", "timestamp": "2026-07-28T02:30:00Z", "status": "read" },
+    { "id": "msg_005_02", "conversationId": "conv_005", "from": "employee", "type": "text", "text": "Noted sir. Starting dispatch immediately.", "timestamp": "2026-07-28T03:15:00Z", "status": "read" },
+    { "id": "msg_005_03", "conversationId": "conv_005", "from": "boss", "type": "text", "text": "Vikram, are all vehicles fueled and ready?", "timestamp": "2026-07-28T04:00:00Z", "status": "read" },
+    { "id": "msg_005_04", "conversationId": "conv_005", "from": "employee", "type": "text", "text": "Yes sir, 6 out of 8 vehicles ready. Two in maintenance but replacement arranged.", "timestamp": "2026-07-28T04:10:00Z", "status": "read" },
+    { "id": "msg_005_05", "conversationId": "conv_005", "from": "employee", "type": "text", "text": "Vehicle breakdown on highway. Sending alternate truck. Delivery delayed by 2 hours.", "timestamp": "2026-07-28T07:00:00Z", "status": "delivered" },
+    { "id": "msg_005_06", "conversationId": "conv_005", "from": "employee", "type": "text", "text": "Sorry for inconvenience sir. Customer has been informed.", "timestamp": "2026-07-28T07:05:00Z", "status": "delivered" },
+    { "id": "msg_005_07", "conversationId": "conv_005", "from": "employee", "type": "text", "text": "Alternate vehicle dispatched. ETA 2 hours.", "timestamp": "2026-07-28T07:20:00Z", "status": "sent" }
+  ],
+  "conv_010": [
+    { "id": "msg_010_01", "conversationId": "conv_010", "from": "bot", "type": "text", "text": "💼 Hi Sameer! New week, new targets! Your sales target for this week: ₹5,00,000. Let's close more deals! 🚀", "timestamp": "2026-07-28T03:30:00Z", "status": "read" },
+    { "id": "msg_010_02", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "Ready to crush it this week! Already have 3 hot leads.", "timestamp": "2026-07-28T04:00:00Z", "status": "read" },
+    { "id": "msg_010_03", "conversationId": "conv_010", "from": "boss", "type": "text", "text": "Good attitude Sameer. Any updates on TechCorp deal?", "timestamp": "2026-07-28T05:00:00Z", "status": "read" },
+    { "id": "msg_010_04", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "TechCorp is very interested. Had a great call yesterday. They want a product demo.", "timestamp": "2026-07-28T05:15:00Z", "status": "read" },
+    { "id": "msg_010_05", "conversationId": "conv_010", "from": "boss", "type": "text", "text": "Set up the demo. Let me know what slides you need.", "timestamp": "2026-07-28T05:30:00Z", "status": "read" },
+    { "id": "msg_010_06", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "Meeting with TechCorp confirmed for Thursday 3 PM. Need product demo slides.", "timestamp": "2026-07-28T07:56:00Z", "status": "delivered" },
+    { "id": "msg_010_07", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "Specifically need: Product overview, pricing, ROI calculator slide and case studies.", "timestamp": "2026-07-28T07:57:00Z", "status": "sent" },
+    { "id": "msg_010_08", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "This is our biggest deal this quarter sir 🙏", "timestamp": "2026-07-28T07:58:00Z", "status": "sent" },
+    { "id": "msg_010_09", "conversationId": "conv_010", "from": "employee", "type": "text", "text": "Deal value approx ₹18 Lakhs annual contract.", "timestamp": "2026-07-28T07:59:00Z", "status": "sending" }
+  ]
+}

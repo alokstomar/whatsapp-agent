@@ -1,0 +1,165 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String     @id @default(uuid())
+  email        String     @unique
+  passwordHash String
+  name         String
+  role         String     @default("BOSS")
+  refreshToken String?
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  auditLogs    AuditLog[]
+}
+
+model Employee {
+  id                String         @id @default(uuid())
+  name              String
+  phone             String         @unique
+  email             String         @unique
+  department        String
+  designation       String
+  profilePhoto      String?
+  status            String         @default("offline")
+  lastSeen          DateTime       @default(now())
+  joiningDate       DateTime
+  totalMessages     Int            @default(0)
+  avgReplyMinutes   Int            @default(15)
+  messagesThisMonth Int            @default(0)
+  version           Int            @default(1)
+  conversations     Conversation[]
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+  deletedAt         DateTime?
+
+  @@index([phone])
+  @@index([department])
+}
+
+model Conversation {
+  id                String    @id @default(uuid())
+  employeeId        String
+  employee          Employee  @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  status            String    @default("open")
+  lastMessage       String?
+  lastMessageTime   DateTime  @default(now())
+  lastMessageFrom   String    @default("employee")
+  unreadCount       Int       @default(0)
+  aiStatus          String    @default("active")
+  automationEnabled Boolean   @default(true)
+  isPinned          Boolean   @default(false)
+  tags              String    @default("[]")
+  version           Int       @default(1)
+  messages          Message[]
+  notes             Note[]
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  deletedAt         DateTime?
+
+  @@index([employeeId])
+  @@index([status])
+}
+
+model Message {
+  id             String       @id @default(uuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  from           String       @default("employee")
+  type           String       @default("text")
+  text           String?
+  mediaUrl       String?
+  mediaName      String?
+  mediaSize      Int?
+  metaMessageId  String?      @unique
+  status         String       @default("sent")
+  reactions      String?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@index([conversationId])
+  @@index([metaMessageId])
+}
+
+model Note {
+  id             String       @id @default(uuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  text           String
+  createdAt      DateTime     @default(now())
+}
+
+model Automation {
+  id             String          @id @default(uuid())
+  name           String
+  description    String?
+  triggerType    String          @default("schedule")
+  frequency      String          @default("daily")
+  scheduleTime   String          @default("09:00")
+  scheduleDays   String          @default("[]")
+  message        String
+  recipientIds   String          @default("[]")
+  status         String          @default("active")
+  lastRunAt      DateTime?
+  nextRunAt      DateTime?
+  executionCount Int             @default(0)
+  successRate    Float           @default(100.0)
+  failureCount   Int             @default(0)
+  logs           AutomationLog[]
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+}
+
+model AutomationLog {
+  id           String     @id @default(uuid())
+  automationId String
+  automation   Automation @relation(fields: [automationId], references: [id], onDelete: Cascade)
+  status       String
+  executedAt   DateTime   @default(now())
+  details      String?
+}
+
+model Broadcast {
+  id            String    @id @default(uuid())
+  name          String
+  type          String    @default("manual")
+  status        String    @default("draft")
+  message       String
+  templateId    String?
+  recipientIds  String    @default("[]")
+  audienceCount Int       @default(0)
+  delivered     Int       @default(0)
+  read          Int       @default(0)
+  failed        Int       @default(0)
+  replied       Int       @default(0)
+  scheduledAt   DateTime?
+  sentAt        DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  entity    String
+  entityId  String?
+  details   String?
+  ipAddress String?
+  createdAt DateTime @default(now())
+}
+
+model FeatureFlag {
+  id          String   @id @default(uuid())
+  key         String   @unique
+  enabled     Boolean  @default(true)
+  description String?
+  updatedAt   DateTime @updatedAt
+}

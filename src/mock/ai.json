@@ -1,0 +1,84 @@
+{
+  "conv_001": {
+    "conversationId": "conv_001",
+    "summary": "Rahul Sharma (Sales) has not yet submitted today's attendance despite the morning reminder. He submitted a proposal draft for Sharma Industries and is working on pricing revisions. Currently 2 unread messages pending response.",
+    "suggestedReplies": [
+      "Please submit your attendance before 10 AM, Rahul.",
+      "Good progress on the proposal. Send the updated version by 2 PM.",
+      "Kindly confirm once the attendance is marked.",
+      "Thanks for the update. Keep the momentum going! 💪"
+    ],
+    "sentiment": "neutral",
+    "sentimentScore": 0.55,
+    "intent": "attendance",
+    "intentConfidence": 0.87,
+    "timeline": [
+      { "id": "tl_001_01", "type": "automation_triggered", "description": "Daily attendance reminder sent via automation", "timestamp": "2026-07-28T03:30:00Z" },
+      { "id": "tl_001_02", "type": "employee_replied", "description": "Rahul replied with good morning message", "timestamp": "2026-07-28T04:15:00Z" },
+      { "id": "tl_001_03", "type": "broadcast_sent", "description": "Q3 Sales Kickoff broadcast received", "timestamp": "2026-07-01T04:00:00Z" },
+      { "id": "tl_001_04", "type": "reminder_sent", "description": "Task update reminder sent at 3 PM", "timestamp": "2026-07-28T07:00:00Z" }
+    ],
+    "generatedAt": "2026-07-28T07:30:00Z"
+  },
+  "conv_002": {
+    "conversationId": "conv_002",
+    "summary": "Priya Patel (HR Manager) has successfully circulated the new leave policy to all teams. New joinee onboarding is scheduled for 10 AM with IT access already set up. All items on track — no action needed.",
+    "suggestedReplies": [
+      "Great job on the onboarding prep, Priya! 👍",
+      "Please share a confirmation once all new joinees have completed onboarding.",
+      "Good work. Keep me posted on any HR escalations today.",
+      "Please ensure exit interviews are scheduled for this week's departures."
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.85,
+    "intent": "general",
+    "intentConfidence": 0.72,
+    "timeline": [
+      { "id": "tl_002_01", "type": "automation_triggered", "description": "Morning greeting automation sent", "timestamp": "2026-07-28T03:00:00Z" },
+      { "id": "tl_002_02", "type": "broadcast_sent", "description": "HR Policy Update broadcast sent", "timestamp": "2026-07-20T05:30:00Z" },
+      { "id": "tl_002_03", "type": "employee_replied", "description": "Priya confirmed policy circulation", "timestamp": "2026-07-28T07:15:00Z" }
+    ],
+    "generatedAt": "2026-07-28T07:20:00Z"
+  },
+  "conv_005": {
+    "conversationId": "conv_005",
+    "summary": "Vikram Singh (Logistics) has reported a vehicle breakdown on the highway causing a 2-hour delivery delay. He has already dispatched an alternate truck and informed the customer. This is an urgent situation requiring follow-up.",
+    "suggestedReplies": [
+      "Understood. Please share the updated ETA as soon as possible.",
+      "Make sure the customer is kept updated every 30 minutes.",
+      "Once resolved, submit an incident report by EOD.",
+      "Good initiative dispatching the alternate truck quickly. Well handled."
+    ],
+    "sentiment": "negative",
+    "sentimentScore": 0.25,
+    "intent": "task",
+    "intentConfidence": 0.91,
+    "timeline": [
+      { "id": "tl_005_01", "type": "broadcast_sent", "description": "Operations SOD Briefing received", "timestamp": "2026-07-28T02:30:00Z" },
+      { "id": "tl_005_02", "type": "employee_replied", "description": "Vikram confirmed dispatch started", "timestamp": "2026-07-28T03:15:00Z" },
+      { "id": "tl_005_03", "type": "status_changed", "description": "Conversation marked urgent", "timestamp": "2026-07-28T07:00:00Z" }
+    ],
+    "generatedAt": "2026-07-28T07:05:00Z"
+  },
+  "conv_010": {
+    "conversationId": "conv_010",
+    "summary": "Sameer Khan (Key Account Manager) has confirmed a high-value meeting with TechCorp on Thursday at 3 PM for a product demo. Deal value is approximately ₹18 Lakhs annual contract. He urgently needs product demo slides including overview, pricing, ROI calculator, and case studies.",
+    "suggestedReplies": [
+      "Excellent Sameer! I'll prepare the demo slides by Wednesday evening.",
+      "Please share TechCorp's specific requirements so we can customize the presentation.",
+      "This is a priority deal. I'll loop in the product team for the demo.",
+      "Well done securing this meeting! What's their main pain point we should address?"
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.9,
+    "intent": "meeting",
+    "intentConfidence": 0.95,
+    "timeline": [
+      { "id": "tl_010_01", "type": "automation_triggered", "description": "Sales target reminder sent", "timestamp": "2026-07-28T03:30:00Z" },
+      { "id": "tl_010_02", "type": "employee_replied", "description": "Sameer confirmed hot leads", "timestamp": "2026-07-28T04:00:00Z" },
+      { "id": "tl_010_03", "type": "broadcast_sent", "description": "Q3 Sales Kickoff broadcast received", "timestamp": "2026-07-01T04:00:00Z" },
+      { "id": "tl_010_04", "type": "employee_replied", "description": "Meeting with TechCorp confirmed", "timestamp": "2026-07-28T07:56:00Z" }
+    ],
+    "generatedAt": "2026-07-28T07:59:00Z"
+  }
+}

@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+server/node_modules
 /.pnp
 .pnp.*
 .yarn/*
@@ -13,9 +14,13 @@
 # testing
 /coverage
 
-# next.js
+# next.js and nest.js build output
 /.next/
 /out/
+/dist/
+server/dist/
+server/prisma/*.db
+server/prisma/*.db-journal
 
 # production
 /build
@@ -32,6 +37,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+server/.env*
 
 # vercel
 .vercel

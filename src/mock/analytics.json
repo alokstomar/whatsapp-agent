@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "totalEmployees": 30,
+    "messagesToday": 247,
+    "pendingReplies": 8,
+    "automationsRunning": 5,
+    "messagesTrend": 12,
+    "pendingTrend": -3
+  },
+  "chartData": [
+    { "date": "Jul 1", "messages": 187, "replies": 142, "broadcasts": 1 },
+    { "date": "Jul 2", "messages": 203, "replies": 178, "broadcasts": 0 },
+    { "date": "Jul 3", "messages": 156, "replies": 130, "broadcasts": 0 },
+    { "date": "Jul 4", "messages": 89, "replies": 67, "broadcasts": 0 },
+    { "date": "Jul 5", "messages": 45, "replies": 38, "broadcasts": 0 },
+    { "date": "Jul 7", "messages": 234, "replies": 198, "broadcasts": 2 },
+    { "date": "Jul 8", "messages": 212, "replies": 189, "broadcasts": 0 },
+    { "date": "Jul 9", "messages": 245, "replies": 210, "broadcasts": 1 },
+    { "date": "Jul 10", "messages": 198, "replies": 167, "broadcasts": 0 },
+    { "date": "Jul 11", "messages": 223, "replies": 195, "broadcasts": 0 },
+    { "date": "Jul 12", "messages": 156, "replies": 134, "broadcasts": 0 },
+    { "date": "Jul 13", "messages": 78, "replies": 56, "broadcasts": 0 },
+    { "date": "Jul 14", "messages": 267, "replies": 231, "broadcasts": 3 },
+    { "date": "Jul 15", "messages": 145, "replies": 110, "broadcasts": 1 },
+    { "date": "Jul 16", "messages": 289, "replies": 256, "broadcasts": 0 },
+    { "date": "Jul 17", "messages": 234, "replies": 209, "broadcasts": 0 },
+    { "date": "Jul 18", "messages": 198, "replies": 176, "broadcasts": 0 },
+    { "date": "Jul 19", "messages": 212, "replies": 190, "broadcasts": 1 },
+    { "date": "Jul 20", "messages": 167, "replies": 145, "broadcasts": 2 },
+    { "date": "Jul 21", "messages": 89, "replies": 72, "broadcasts": 0 },
+    { "date": "Jul 22", "messages": 56, "replies": 43, "broadcasts": 0 },
+    { "date": "Jul 23", "messages": 278, "replies": 245, "broadcasts": 1 },
+    { "date": "Jul 24", "messages": 312, "replies": 287, "broadcasts": 0 },
+    { "date": "Jul 25", "messages": 245, "replies": 218, "broadcasts": 2 },
+    { "date": "Jul 26", "messages": 189, "replies": 167, "broadcasts": 0 },
+    { "date": "Jul 27", "messages": 167, "replies": 145, "broadcasts": 1 },
+    { "date": "Jul 28", "messages": 247, "replies": 198, "broadcasts": 2 }
+  ],
+  "recentActivity": [
+    { "id": "act_001", "type": "message", "description": "Sameer Khan sent 4 new messages about TechCorp meeting", "employeeName": "Sameer Khan", "employeePhoto": null, "timestamp": "2026-07-28T07:59:00Z" },
+    { "id": "act_002", "type": "broadcast", "description": "Training Announcement broadcast sent to 30 employees", "employeeName": "You", "employeePhoto": null, "timestamp": "2026-07-28T07:30:00Z" },
+    { "id": "act_003", "type": "reply", "description": "Suresh Kumar confirmed all dispatches complete", "employeeName": "Suresh Kumar", "employeePhoto": null, "timestamp": "2026-07-28T07:55:00Z" },
+    { "id": "act_004", "type": "message", "description": "Vikram Singh reported vehicle breakdown — urgent", "employeeName": "Vikram Singh", "employeePhoto": null, "timestamp": "2026-07-28T07:00:00Z" },
+    { "id": "act_005", "type": "automation", "description": "Daily attendance reminder sent to all 30 employees", "employeeName": "System", "employeePhoto": null, "timestamp": "2026-07-28T03:30:00Z" },
+    { "id": "act_006", "type": "reply", "description": "Priya Patel confirmed HR policy circulated to all teams", "employeeName": "Priya Patel", "employeePhoto": null, "timestamp": "2026-07-28T07:15:00Z" },
+    { "id": "act_007", "type": "message", "description": "Swati Mishra flagged quality defect in batch #B789", "employeeName": "Swati Mishra", "employeePhoto": null, "timestamp": "2026-07-28T07:42:00Z" },
+    { "id": "act_008", "type": "broadcast", "description": "Salary disbursement notice sent to all employees", "employeeName": "You", "employeePhoto": null, "timestamp": "2026-07-28T05:00:00Z" }
+  ]
+}
